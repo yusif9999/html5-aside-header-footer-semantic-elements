@@ -54,7 +54,7 @@ No installation needed.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/personal-cv-page.git
+   git clone https://github.com/yusif9999/html5-aside-header-footer-semantic-elements.git
    ```
 2. Open `index.html` in your browser.
 
