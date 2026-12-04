@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- sample profile photo: replace it with your own photo -->
+  <rect width="300" height="300" fill="#5eead4"/>
+  <circle cx="150" cy="118" r="55" fill="#134e4a"/>
+  <path d="M50 300 C50 215 100 185 150 185 C200 185 250 215 250 300 Z" fill="#134e4a"/>
+</svg>
